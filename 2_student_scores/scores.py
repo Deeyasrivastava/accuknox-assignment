@@ -38,7 +38,7 @@ def plot(scores, average, outfile):
 
 def main():
     parser = argparse.ArgumentParser()
-    parser.add_argument("--url", default="http://localhost:8000/scores.json")
+    parser.add_argument("--url", default="https://raw.githubusercontent.com/Deeyasrivastava/accuknox-assignment/main/2_student_scores/scores.json")
     parser.add_argument("--out", default="scores.png")
     args = parser.parse_args()
 
